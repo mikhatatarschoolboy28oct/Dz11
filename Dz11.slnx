@@ -3,5 +3,4 @@
   <Project Path="Tasks/Tasks.csproj" />
   <Project Path="Tumakov11/Tumakov11.csproj" />
   <Project Path="Tumakov12/Tumakov12.csproj" />
-  <Project Path="TumakovDz11/TumakovDz11.csproj" />
 </Solution>

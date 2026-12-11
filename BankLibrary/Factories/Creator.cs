@@ -1,6 +1,6 @@
 using System.Collections;
 
-namespace TumakovDz11.Isolated
+namespace BankLibrary
 {
     public class Creator
     {

@@ -33,6 +33,7 @@ namespace Tumakov11
             {
                 Console.WriteLine("Счёт №" + n2 + " не найден");
             }
+            Tumakov11.Homework112.Run();
         }
     }
 }
