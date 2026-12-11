@@ -1,10 +1,8 @@
 using System.Collections;
-using Tumakov11.Enums;
-using Tumakov11.Models;
 
-namespace Tumakov11.Factories
+namespace BankLibrary
 {
-    internal static class BankAccountFactory
+    public static class BankAccountFactory
     {
         private static Hashtable accounts = new Hashtable();
 

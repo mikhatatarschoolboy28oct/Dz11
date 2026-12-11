@@ -1,8 +1,6 @@
-using Tumakov11.Enums;
-
-namespace Tumakov11.Models
+namespace BankLibrary
 {
-    internal class BankAccount
+    public class BankAccount
     {
         private static int nextNumber = 1;
 
