@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tasks/Tasks.csproj" />
+  <Project Path="Tumakov11/Tumakov11.csproj" />
+  <Project Path="Tumakov12/Tumakov12.csproj" />
+</Solution>
