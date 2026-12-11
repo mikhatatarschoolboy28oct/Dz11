@@ -47,5 +47,18 @@ namespace BankLibrary
         {
             return "Счёт №" + Number + ", тип: " + Type + ", баланс: " + Balance;
         }
+
+        public static bool operator ==(BankAccount? a, BankAccount? b)
+        {
+            if (ReferenceEquals(a, b)) return true;
+            if (a is null || b is null) return false;
+            return a.Balance == b.Balance && a.Type == b.Type;
+        }
+
+        public static bool operator !=(BankAccount? a, BankAccount? b) => !(a == b);
+
+        public override bool Equals(object? obj) => obj is BankAccount other && this == other;
+
+        public override int GetHashCode() => HashCode.Combine(Balance, Type);
     }
 }
